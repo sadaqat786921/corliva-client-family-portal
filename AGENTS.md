@@ -78,6 +78,7 @@ Margaret Hale has a 2-hour morning visit every day with Grace Mensah. Susan's re
 - **Care Coordinator** — `sadaqat786921/Corliva-care-cordinator-portal` (answers family requests, invites family, removes access).
 - **Care Supervisor** — `sadaqat786921/Corliva-care-supervisor-portal` (approves visits and care plans before families see them).
 - **Agency Admin**, **HR Officer**, **Director of Nursing**, **Caregiver**, **Finance Officer** — their own portals.
+- **Super Admin (Platform Admin)** — own portal: `sadaqat786921/corliva-super-admin-portal` (CORLIVA's own team: adds agencies and their first Agency Admin, plans and subscriptions, features per agency, roles and permissions, connections, sign-in security, backups and platform audit history; support access to an agency is view only and the Agency Admin is told).
 
 ## Run
 ```
